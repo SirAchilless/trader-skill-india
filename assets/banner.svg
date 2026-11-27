@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">Trader Skill India</title><desc id="desc">Indian equity research, from evidence to review. NSE and BSE, INR and IST.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1526"/><stop offset="1" stop-color="#142d37"/></linearGradient></defs>
+<rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+<path d="M0 319H1280" stroke="#34d399" stroke-width="3"/>
+<g fill="none" stroke="#26434d" stroke-width="1"><path d="M825 55V265M915 55V265M1005 55V265M1095 55V265M1185 55V265M790 85H1220M790 145H1220M790 205H1220M790 265H1220"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="66" y="73" fill="#70e0b8" font-size="15" font-weight="700" letter-spacing="3">RESEARCH • SCREEN • REVIEW</text>
+<text x="62" y="148" fill="#f2f7fb" font-size="58" font-weight="700">Trader Skill India</text>
+<text x="66" y="192" fill="#b6cad3" font-size="22">Indian equity research, from evidence to review.</text>
+<text x="66" y="258" fill="#d8e8ee" font-size="16" letter-spacing="2">NSE / BSE    ·    INR / IST    ·    11 CONNECTED SKILLS</text></g>
+<g stroke="#4fd1aa" stroke-width="3" fill="#173c39"><rect x="830" y="105" width="74" height="74" rx="14"/><rect x="971" y="105" width="74" height="74" rx="14"/><rect x="1112" y="105" width="74" height="74" rx="14"/><path d="M904 142H971M1045 142H1112"/></g>
+<g stroke="#e1fff2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M850 125H882M850 137H882M850 149H874M850 161H866"/><path d="M991 126H1025L1013 141V158L1003 163V141Z"/><path d="M1130 143L1144 157L1168 130"/></g>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#bdd5db" text-anchor="middle"><text x="867" y="210">EVIDENCE</text><text x="1008" y="210">SCREEN</text><text x="1149" y="210">REVIEW</text></g>
+</svg>

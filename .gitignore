@@ -1,0 +1,21 @@
+# Private portfolio inputs, orders, approvals and local research
+/trader/
+.env
+.env.*
+!.env.example
+
+# Python-generated files and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp

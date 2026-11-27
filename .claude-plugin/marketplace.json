@@ -3,8 +3,8 @@
   "name": "trader-skill-india",
   "description": "Eleven Indian NSE/BSE stock skills using MCA/ROC, exchange filings and authentic sources; no SEC.",
   "owner": {
-    "name": "Jake Schincariol",
-    "url": "https://opusjake.ai"
+    "name": "SirAchilless",
+    "url": "https://github.com/SirAchilless"
   },
   "plugins": [
     {
@@ -12,7 +12,7 @@
       "description": "Eleven Indian NSE/BSE stock skills using MCA/ROC, exchange filings and authentic sources; no SEC.",
       "source": "./",
       "category": "productivity",
-      "homepage": "https://github.com/Jakeschincariol/trader-skill"
+      "homepage": "https://github.com/SirAchilless/trader-skill-india"
     }
   ]
 }

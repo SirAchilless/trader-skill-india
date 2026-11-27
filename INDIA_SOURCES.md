@@ -95,7 +95,7 @@ Muhurat/special-session times, including weekend sessions. Never reuse NYSE holi
 
 Keep this entire pack together: each skill's Python helper imports shared modules
 from the parent directory. Do not copy just one skill folder without its parent
-helpers. Use the local plugin path in README, not the original upstream URL.
+helpers. Use this repository's GitHub marketplace in README, not the original upstream URL.
 Money keys are `min_order_inr` and `max_order_inr`; old USD keys require explicit
 migration, never reinterpret a saved US portfolio as Indian stocks. Rebuild old
 risk/approval state after migration. Examples are illustrative schemas, not live
