@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {
+      "id": "opening-bell",
+      "type": "opening_bell"
+    }
+  ]
+}

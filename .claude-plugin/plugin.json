@@ -1,0 +1,21 @@
+{
+  "name": "trader-skill-india",
+  "description": "Eleven Indian NSE/BSE stock skills using MCA/ROC, exchange filings and authentic sources; no SEC.",
+  "version": "1.0.0-india",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://github.com/Jakeschincariol/trader-skill",
+  "repository": "https://github.com/Jakeschincariol/trader-skill",
+  "license": "MIT",
+  "keywords": [
+    "india",
+    "nse",
+    "bse",
+    "roc",
+    "portfolio",
+    "claude-skills"
+  ],
+  "skills": "./"
+}

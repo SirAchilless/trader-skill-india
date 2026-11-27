@@ -1,0 +1,17 @@
+{
+  "source": "Illustrative weights only; not an investor disclosure",
+  "as_of": "2026-11-27",
+  "currency": "INR",
+  "weights": [
+    {
+      "ticker": "NSE:RELIANCE",
+      "name": "Reliance Industries",
+      "weight": 50
+    },
+    {
+      "ticker": "NSE:TCS",
+      "name": "Tata Consultancy Services",
+      "weight": 50
+    }
+  ]
+}

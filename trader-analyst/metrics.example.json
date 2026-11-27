@@ -1,0 +1,14 @@
+{
+  "note": "Schema only. Replace null metrics with sourced numbers.",
+  "companies": [
+    {
+      "ticker": "NSE:RELIANCE",
+      "currency": "INR",
+      "as_of": "2026-09-30",
+      "source_url": "https://www.nseindia.in/companies-listing/corporate-integrated-filing",
+      "revenue_growth_yoy": null,
+      "operating_margin": null,
+      "eps_ttm": null
+    }
+  ]
+}
